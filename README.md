@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,838 · **Forks**: 428 · **Open issues**: 413 · **Contributors**: 73
+- **Stars**: 9,848 · **Forks**: 428 · **Open issues**: 413 · **Contributors**: 73
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 2 | 6 | 1 | 6 | 2 |
-| last60d | 2026-10-13 | 1 | 2 | 13 | 1 | 11 | 4 |
-| 90d | 2026-09-13 | 2 | 10 | 23 | 4 | 16 | 24 |
-| last180d | 2026-06-15 | 3 | 21 | 27 | 9 | 21 | 60 |
-| 360d | 2025-12-17 | 5 | 30 | 32 | 21 | 30 | 88 |
-| last720d | 2024-12-22 | 5 | 32 | 35 | 42 | 46 | 96 |
+| 30d | 2026-11-13 | 0 | 2 | 6 | 1 | 6 | 2 |
+| last60d | 2026-10-14 | 1 | 2 | 13 | 1 | 11 | 2 |
+| 90d | 2026-09-14 | 2 | 10 | 21 | 4 | 16 | 12 |
+| last180d | 2026-06-16 | 3 | 21 | 27 | 9 | 21 | 57 |
+| 360d | 2025-12-18 | 5 | 30 | 32 | 21 | 30 | 88 |
+| last720d | 2024-12-23 | 5 | 32 | 35 | 42 | 46 | 96 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for bubblewrap lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:46:34Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:37:43Z._
