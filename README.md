@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,848 · **Forks**: 428 · **Open issues**: 413 · **Contributors**: 73
+- **Stars**: 9,866 · **Forks**: 429 · **Open issues**: 413 · **Contributors**: 73
 
 ## Totals (cumulative)
 
@@ -57,18 +57,37 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 2 | 6 | 1 | 6 | 2 |
-| last60d | 2026-10-14 | 1 | 2 | 13 | 1 | 11 | 2 |
-| 90d | 2026-09-14 | 2 | 10 | 21 | 4 | 16 | 12 |
-| last180d | 2026-06-16 | 3 | 21 | 27 | 9 | 21 | 57 |
-| 360d | 2025-12-18 | 5 | 30 | 32 | 21 | 30 | 88 |
-| last720d | 2024-12-23 | 5 | 32 | 35 | 42 | 46 | 96 |
+| 30d | 2026-11-14 | 0 | 2 | 6 | 1 | 6 | 2 |
+| last60d | 2026-10-15 | 0 | 2 | 13 | 1 | 11 | 2 |
+| 90d | 2026-09-15 | 2 | 7 | 21 | 4 | 16 | 12 |
+| last180d | 2026-06-17 | 3 | 21 | 27 | 9 | 21 | 57 |
+| 360d | 2025-12-19 | 5 | 30 | 32 | 21 | 30 | 88 |
+| last720d | 2024-12-24 | 5 | 32 | 35 | 42 | 46 | 96 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [bubblewrap-0.13.1.tar.xz](https://github.com/containers/bubblewrap/releases/download/v0.13.1/bubblewrap-0.13.1.tar.xz) | 126.4 KiB | `other` |
+
+## Distribution status
+
+Reported by **213** distros on [repology.org](https://repology.org/project/bubblewrap). **54** are ✅ on the latest upstream release, **135** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.13.1` | ✅ latest |
+| Debian 14 | `0.13.1` | ✅ latest |
+| Debian 13 | `0.12.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.11.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.9.0` | ⚠️ outdated |
+| Arch | `0.13.1` | ✅ latest |
+| Homebrew | `0.13.1` | ✅ latest |
+| Fedora rawhide | `0.13.1` | ✅ latest |
+| Nix unstable | `0.13.1` | ✅ latest |
+| Void | `0.13.1` | ✅ latest |
+| Alpine edge | `0.13.1` | ✅ latest |
+| openSUSE Tumbleweed | `0.13.1` | ✅ latest |
 
 ## Improve this data
 
@@ -79,4 +98,4 @@ Install metadata for bubblewrap lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:37:43Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:40:17Z._
