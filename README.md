@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,866 · **Forks**: 429 · **Open issues**: 413 · **Contributors**: 73
+- **Stars**: 9,893 · **Forks**: 430 · **Open issues**: 414 · **Contributors**: 73
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 154 · **Open PRs**: 62 · **Closed issues**: 248 · **Open issues**: 165 · **Commits**: 752
+- **Releases**: 28 · **Merged PRs**: 154 · **Open PRs**: 63 · **Closed issues**: 248 · **Open issues**: 166 · **Commits**: 752
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 2 | 6 | 1 | 6 | 2 |
-| last60d | 2026-10-15 | 0 | 2 | 13 | 1 | 11 | 2 |
-| 90d | 2026-09-15 | 2 | 7 | 21 | 4 | 16 | 12 |
-| last180d | 2026-06-17 | 3 | 21 | 27 | 9 | 21 | 57 |
-| 360d | 2025-12-19 | 5 | 30 | 32 | 21 | 30 | 88 |
-| last720d | 2024-12-24 | 5 | 32 | 35 | 42 | 46 | 96 |
+| 30d | 2026-11-15 | 0 | 2 | 6 | 1 | 7 | 2 |
+| last60d | 2026-10-16 | 0 | 2 | 14 | 1 | 12 | 2 |
+| 90d | 2026-09-16 | 2 | 6 | 22 | 3 | 17 | 12 |
+| last180d | 2026-06-18 | 3 | 21 | 28 | 9 | 22 | 57 |
+| 360d | 2025-12-20 | 5 | 30 | 33 | 20 | 30 | 88 |
+| last720d | 2024-12-25 | 5 | 32 | 36 | 42 | 47 | 96 |
 
 ## Release assets
 
@@ -98,4 +98,4 @@ Install metadata for bubblewrap lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:40:17Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:53:52Z._
