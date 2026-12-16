@@ -47,47 +47,28 @@ x install bubblewrap
 
 ## 流行度
 
-- **Star**: 9,893 · **Fork**: 430 · **开放 issue**: 414 · **贡献者**: 73
+- **Star**: 9,910 · **Fork**: 430 · **开放 issue**: 414 · **贡献者**: 73
 
 ## 累计统计
 
-- **发布数**: 28 · **已合并 PR**: 154 · **开放 PR**: 63 · **已关闭 issue**: 248 · **开放 issue**: 166 · **提交数**: 752
+- **发布数**: 28 · **已合并 PR**: 154 · **开放 PR**: 64 · **已关闭 issue**: 248 · **开放 issue**: 166 · **提交数**: 752
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 2 | 6 | 1 | 7 | 2 |
-| last60d | 2026-10-16 | 0 | 2 | 14 | 1 | 12 | 2 |
-| 90d | 2026-09-16 | 2 | 6 | 22 | 3 | 17 | 12 |
-| last180d | 2026-06-18 | 3 | 21 | 28 | 9 | 22 | 57 |
-| 360d | 2025-12-20 | 5 | 30 | 33 | 20 | 30 | 88 |
-| last720d | 2024-12-25 | 5 | 32 | 36 | 42 | 47 | 96 |
+| 30d | 2026-11-16 | 0 | 2 | 6 | 1 | 7 | 2 |
+| last60d | 2026-10-17 | 0 | 2 | 15 | 1 | 11 | 2 |
+| 90d | 2026-09-17 | 2 | 5 | 22 | 3 | 16 | 12 |
+| last180d | 2026-06-19 | 3 | 21 | 29 | 9 | 22 | 57 |
+| 360d | 2025-12-21 | 5 | 30 | 34 | 20 | 30 | 88 |
+| last720d | 2024-12-26 | 5 | 32 | 37 | 42 | 47 | 96 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
 | [bubblewrap-0.13.1.tar.xz](https://github.com/containers/bubblewrap/releases/download/v0.13.1/bubblewrap-0.13.1.tar.xz) | 126.4 KiB | `other` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/bubblewrap) 上共有 **213** 个发行版报告此项目。**54** 个 ✅ 已是最新上游版本，**135** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `0.13.1` | ✅ latest |
-| Debian 14 | `0.13.1` | ✅ latest |
-| Debian 13 | `0.12.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.11.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.9.0` | ⚠️ outdated |
-| Arch | `0.13.1` | ✅ latest |
-| Homebrew | `0.13.1` | ✅ latest |
-| Fedora rawhide | `0.13.1` | ✅ latest |
-| Nix unstable | `0.13.1` | ✅ latest |
-| Void | `0.13.1` | ✅ latest |
-| Alpine edge | `0.13.1` | ✅ latest |
-| openSUSE Tumbleweed | `0.13.1` | ✅ latest |
 
 ## 改进这些数据
 
@@ -98,4 +79,4 @@ bubblewrap 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261215.yml` · 2026-12-15T19:53:53Z._
+_数据快照: `data/card/261216.yml` · 2026-12-16T15:06:19Z._
