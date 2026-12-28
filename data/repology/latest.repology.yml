@@ -1,291 +1,80 @@
-- repo: almalinux_8
-  subrepo: BaseOS
-  srcname: bubblewrap
-  visiblename: bubblewrap
-  version: 0.4.0
-  origversion: 0.4.0-1.el8
-  status: outdated
-  summary: Core execution tool for unprivileged containers
-  maintainers:
-    - packager@cloudlinux.com
-  licenses:
-    - LGPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: almalinux_8
-  subrepo: BaseOS
-  srcname: bubblewrap
-  visiblename: bubblewrap
-  version: 0.4.0
-  origversion: 0.4.0-2.el8_10
-  status: outdated
-  summary: Core execution tool for unprivileged containers
-  maintainers:
-    - packager@almalinux.org
-  licenses:
-    - LGPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: almalinux_8
-  subrepo: BaseOS
-  srcname: bubblewrap
-  visiblename: bubblewrap
-  version: 0.4.0
-  origversion: 0.4.0-3.el8_10
-  status: outdated
-  summary: Core execution tool for unprivileged containers
-  maintainers:
-    - packager@almalinux.org
-  licenses:
-    - LGPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: epel_7
-  srcname: bubblewrap
-  visiblename: bubblewrap
-  version: 0.3.0
-  origversion: 0.3.0-1.el7
-  status: outdated
-  summary: Core execution tool for unprivileged containers
-  licenses:
-    - LGPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: centos_8
-  subrepo: BaseOS
-  srcname: bubblewrap
-  visiblename: bubblewrap
-  version: 0.4.0
-  origversion: 0.4.0-1.el8
-  status: outdated
-  summary: Core execution tool for unprivileged containers
-  maintainers:
-    - bugs@centos.org
-  licenses:
-    - LGPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: centos_stream_8
-  subrepo: BaseOS
-  srcname: bubblewrap
-  visiblename: bubblewrap
-  version: 0.4.0
-  origversion: 0.4.0-1.el8
-  status: outdated
-  summary: Core execution tool for unprivileged containers
-  maintainers:
-    - bugs@centos.org
-  licenses:
-    - LGPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: appstream
-  srcname: bubblewrap
-  visiblename: bubblewrap
-  version: 0.4.0
-  origversion: 0.4.0-2.el8_10
-  status: outdated
-  summary: Core execution tool for unprivileged containers
-  licenses:
-    - LGPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: eurolinux_8
+- repo: eurolinux_9
   subrepo: baseos
   srcname: bubblewrap
+  binnames:
+    - bubblewrap
+    - bubblewrap-debuginfo
+    - bubblewrap-debugsource
   visiblename: bubblewrap
-  version: 0.3.0
-  origversion: 0.3.0-1.el8
-  status: legacy
+  version: 0.4.1
+  origversion: 0.4.1-6.el9
+  status: outdated
   summary: Core execution tool for unprivileged containers
   licenses:
     - LGPLv2+
   categories:
     - Unspecified
-  vulnerable: true
-- repo: eurolinux_8
+- repo: eurolinux_9
   subrepo: baseos
   srcname: bubblewrap
+  binnames:
+    - bubblewrap
+    - bubblewrap-debuginfo
+    - bubblewrap-debugsource
   visiblename: bubblewrap
-  version: 0.4.0
-  origversion: 0.4.0-1.el8
+  version: 0.4.1
+  origversion: 0.4.1-7.el9_4
   status: outdated
   summary: Core execution tool for unprivileged containers
   licenses:
     - LGPLv2+
   categories:
     - Unspecified
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: baseos
-  srcname: bubblewrap
-  visiblename: bubblewrap
-  version: 0.4.0
-  origversion: 0.4.0-2.el8_10
-  status: outdated
-  summary: Core execution tool for unprivileged containers
-  licenses:
-    - LGPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: openeuler_20_03_lts_sp3
-  srcname: bubblewrap
-  visiblename: bubblewrap
-  version: 0.3.3
-  origversion: 0.3.3-1.oe1
-  status: outdated
-  summary: Core execution tool for unprivileged containers
-  licenses:
-    - LGPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: openeuler_20_03_lts_sp4
-  srcname: bubblewrap
-  visiblename: bubblewrap
-  version: 0.3.3
-  origversion: 0.3.3-1.oe2003sp4
-  status: outdated
-  summary: Core execution tool for unprivileged containers
-  licenses:
-    - LGPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: openkylin_1_0
-  subrepo: yangtze/main
+- repo: openkylin_3_0
+  subrepo: huanghe/main
   srcname: bubblewrap
   binnames:
     - bubblewrap
   visiblename: bubblewrap
-  version: 0.4.0
-  origversion: 0.4.0-ok3
+  version: 0.11.1
+  origversion: 0.11.1-ok1
   status: outdated
   maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
+    - packaging@lists.openkylin.top
     - gcs@debian.org
     - smcv@debian.org
   categories:
     - admin
-  vulnerable: true
-- repo: rocky_8
-  subrepo: BaseOS
-  srcname: bubblewrap
-  visiblename: bubblewrap
-  version: 0.4.0
-  origversion: 0.4.0-1.el8
-  status: outdated
-  summary: Core execution tool for unprivileged containers
-  maintainers:
-    - infrastructure@rockylinux.org
-  licenses:
-    - LGPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: rocky_8
-  subrepo: BaseOS
-  srcname: bubblewrap
-  visiblename: bubblewrap
-  version: 0.4.0
-  origversion: 0.4.0-2.el8_10
-  status: outdated
-  summary: Core execution tool for unprivileged containers
-  maintainers:
-    - infrastructure@rockylinux.org
-  licenses:
-    - LGPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: rocky_8
-  subrepo: BaseOS
-  srcname: bubblewrap
-  visiblename: bubblewrap
-  version: 0.4.0
-  origversion: 0.4.0-3.el8_10
-  status: outdated
-  summary: Core execution tool for unprivileged containers
-  maintainers:
-    - infrastructure@rockylinux.org
-  licenses:
-    - LGPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: ubuntu_18_04
-  subrepo: bionic/universe
+- repo: openkylin_3_0
+  subrepo: huanghe-proposed/main
   srcname: bubblewrap
   binnames:
     - bubblewrap
   visiblename: bubblewrap
-  version: 0.2.1
-  origversion: 0.2.1-1
+  version: 0.11.1
+  origversion: 0.11.1-ok1
+  status: outdated
+  maintainers:
+    - packaging@lists.openkylin.top
+    - gcs@debian.org
+    - smcv@debian.org
+  categories:
+    - admin
+- repo: pardus_21
+  subrepo: main
+  srcname: bubblewrap
+  binnames:
+    - bubblewrap
+  visiblename: bubblewrap
+  version: 0.4.1
+  origversion: 0.4.1-3
   status: outdated
   maintainers:
     - pkg-utopia-maintainers@lists.alioth.debian.org
     - gcs@debian.org
     - smcv@debian.org
   categories:
-    - universe/misc
-  vulnerable: true
-- repo: ubuntu_18_04
-  subrepo: bionic-updates/main
-  srcname: bubblewrap
-  binnames:
-    - bubblewrap
-  visiblename: bubblewrap
-  version: 0.2.1
-  origversion: 0.2.1-1ubuntu0.1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - gcs@debian.org
-    - smcv@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: ubuntu_20_04
-  subrepo: focal-updates/main
-  srcname: bubblewrap
-  binnames:
-    - bubblewrap
-  visiblename: bubblewrap
-  version: 0.4.0
-  origversion: 0.4.0-1ubuntu4.1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - gcs@debian.org
-    - smcv@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: ubuntu_20_04
-  subrepo: focal/main
-  srcname: bubblewrap
-  binnames:
-    - bubblewrap
-  visiblename: bubblewrap
-  version: 0.4.0
-  origversion: 0.4.0-1ubuntu4
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - gcs@debian.org
-    - smcv@debian.org
-  categories:
-    - misc
-  vulnerable: true
+    - admin
 - repo: parrot
   subrepo: parrot/main
   srcname: bubblewrap
@@ -301,48 +90,6 @@
     - smcv@debian.org
   categories:
     - admin
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: bubblewrap
-  binnames:
-    - bubblewrap
-  visiblename: bubblewrap
-  version: 0.12.0
-  origversion: 0.12.0-1~deb13u1
-  status: outdated
-  maintainers:
-    - pkg-utopia-maintainers@lists.alioth.debian.org
-    - gcs@debian.org
-    - smcv@debian.org
-  categories:
-    - admin
-- repo: pclinuxos
-  srcname: bubblewrap
-  visiblename: bubblewrap
-  version: 0.12.0
-  origversion: 0.12.0-1pclos2026
-  status: outdated
-  summary: Core execution tool for unprivileged containers
-  categories:
-    - Security
-- repo: almalinux_9
-  subrepo: BaseOS
-  srcname: bubblewrap
-  binnames:
-    - bubblewrap-debugsource
-    - bubblewrap-debuginfo
-    - bubblewrap
-  visiblename: bubblewrap
-  version: 0.6.3
-  origversion: 0.6.3-1.el9_9.1
-  status: outdated
-  summary: Core execution tool for unprivileged containers
-  maintainers:
-    - packager@almalinux.org
-  licenses:
-    - LGPL-2.0-or-later
-  categories:
-    - Unspecified
 - repo: adelie_current
   subrepo: system
   srcname: bubblewrap
@@ -395,6 +142,21 @@
     - maxcrees@me.com
   licenses:
     - LGPL-2.0+
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: bubblewrap
+  binnames:
+    - bubblewrap
+  visiblename: bubblewrap
+  version: 0.12.0
+  origversion: 0.12.0-1~deb13u1
+  status: outdated
+  maintainers:
+    - pkg-utopia-maintainers@lists.alioth.debian.org
+    - gcs@debian.org
+    - smcv@debian.org
+  categories:
+    - admin
 - repo: adelie_current
   subrepo: system
   srcname: bubblewrap
@@ -427,6 +189,24 @@
   visiblename: bubblewrap
   version: 0.6.3
   origversion: 0.6.3-1.el9_8.1
+  status: outdated
+  summary: Core execution tool for unprivileged containers
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - LGPL-2.0-or-later
+  categories:
+    - Unspecified
+- repo: almalinux_9
+  subrepo: BaseOS
+  srcname: bubblewrap
+  binnames:
+    - bubblewrap-debugsource
+    - bubblewrap-debuginfo
+    - bubblewrap
+  visiblename: bubblewrap
+  version: 0.6.3
+  origversion: 0.6.3-1.el9_9.1
   status: outdated
   summary: Core execution tool for unprivileged containers
   maintainers:
@@ -513,6 +293,15 @@
     - timo.teras@iki.fi
   licenses:
     - LGPL-2.0-or-later
+- repo: pclinuxos
+  srcname: bubblewrap
+  visiblename: bubblewrap
+  version: 0.12.0
+  origversion: 0.12.0-1pclos2026
+  status: outdated
+  summary: Core execution tool for unprivileged containers
+  categories:
+    - Security
 - repo: alpine_3_19
   subrepo: main
   srcname: bubblewrap
@@ -565,21 +354,6 @@
     - timo.teras@iki.fi
   licenses:
     - LGPL-2.0-or-later
-- repo: openkylin_3_0
-  subrepo: huanghe-proposed/main
-  srcname: bubblewrap
-  binnames:
-    - bubblewrap
-  visiblename: bubblewrap
-  version: 0.11.1
-  origversion: 0.11.1-ok1
-  status: outdated
-  maintainers:
-    - packaging@lists.openkylin.top
-    - gcs@debian.org
-    - smcv@debian.org
-  categories:
-    - admin
 - repo: alpine_3_20
   subrepo: main
   srcname: bubblewrap
@@ -1363,6 +1137,21 @@
   maintainers:
     - tbier@posteo.de
 - repo: debian_11
+  subrepo: bullseye-security/main
+  srcname: bubblewrap
+  binnames:
+    - bubblewrap
+  visiblename: bubblewrap
+  version: 0.4.1
+  origversion: 0.4.1-3+deb11u1
+  status: outdated
+  maintainers:
+    - pkg-utopia-maintainers@lists.alioth.debian.org
+    - gcs@debian.org
+    - smcv@debian.org
+  categories:
+    - admin
+- repo: debian_11
   subrepo: bullseye/main
   srcname: bubblewrap
   binnames:
@@ -1377,14 +1166,14 @@
     - smcv@debian.org
   categories:
     - admin
-- repo: debian_11
-  subrepo: bullseye-security/main
+- repo: debian_12
+  subrepo: bookworm-security/main
   srcname: bubblewrap
   binnames:
     - bubblewrap
   visiblename: bubblewrap
-  version: 0.4.1
-  origversion: 0.4.1-3+deb11u1
+  version: 0.12.0
+  origversion: 0.12.0-1~deb12u1
   status: outdated
   maintainers:
     - pkg-utopia-maintainers@lists.alioth.debian.org
@@ -1400,22 +1189,7 @@
   visiblename: bubblewrap
   version: 0.8.0
   origversion: 0.8.0-2+deb12u1
-  status: outdated
-  maintainers:
-    - pkg-utopia-maintainers@lists.alioth.debian.org
-    - gcs@debian.org
-    - smcv@debian.org
-  categories:
-    - admin
-- repo: debian_12
-  subrepo: bookworm-security/main
-  srcname: bubblewrap
-  binnames:
-    - bubblewrap
-  visiblename: bubblewrap
-  version: 0.8.0
-  origversion: 0.8.0-2+deb12u1
-  status: outdated
+  status: legacy
   maintainers:
     - pkg-utopia-maintainers@lists.alioth.debian.org
     - gcs@debian.org
@@ -1445,21 +1219,6 @@
   visiblename: bubblewrap
   version: 0.12.0
   origversion: 0.12.0-1~deb13u1
-  status: outdated
-  maintainers:
-    - pkg-utopia-maintainers@lists.alioth.debian.org
-    - gcs@debian.org
-    - smcv@debian.org
-  categories:
-    - admin
-- repo: pardus_21
-  subrepo: main
-  srcname: bubblewrap
-  binnames:
-    - bubblewrap
-  visiblename: bubblewrap
-  version: 0.4.1
-  origversion: 0.4.1-3
   status: outdated
   maintainers:
     - pkg-utopia-maintainers@lists.alioth.debian.org
@@ -1555,38 +1314,6 @@
     - smcv@debian.org
   categories:
     - admin
-- repo: eurolinux_9
-  subrepo: baseos
-  srcname: bubblewrap
-  binnames:
-    - bubblewrap
-    - bubblewrap-debuginfo
-    - bubblewrap-debugsource
-  visiblename: bubblewrap
-  version: 0.4.1
-  origversion: 0.4.1-6.el9
-  status: outdated
-  summary: Core execution tool for unprivileged containers
-  licenses:
-    - LGPLv2+
-  categories:
-    - Unspecified
-- repo: eurolinux_9
-  subrepo: baseos
-  srcname: bubblewrap
-  binnames:
-    - bubblewrap
-    - bubblewrap-debuginfo
-    - bubblewrap-debugsource
-  visiblename: bubblewrap
-  version: 0.4.1
-  origversion: 0.4.1-7.el9_4
-  status: outdated
-  summary: Core execution tool for unprivileged containers
-  licenses:
-    - LGPLv2+
-  categories:
-    - Unspecified
 - repo: exherbo
   subrepo: desktop
   srcname: sys-apps/bubblewrap
@@ -1660,20 +1387,6 @@
   categories:
     - Unspecified
 - repo: fedora_43
-  subrepo: release
-  srcname: bubblewrap
-  binnames:
-    - bubblewrap
-  visiblename: bubblewrap
-  version: 0.11.0
-  origversion: 0.11.0-2.fc43
-  status: legacy
-  summary: Core execution tool for unprivileged containers
-  licenses:
-    - LGPL-2.0-or-later
-  categories:
-    - Unspecified
-- repo: fedora_43
   subrepo: updates
   srcname: bubblewrap
   binnames:
@@ -1687,14 +1400,14 @@
     - LGPL-2.1-or-later
   categories:
     - Unspecified
-- repo: fedora_44
+- repo: fedora_43
   subrepo: release
   srcname: bubblewrap
   binnames:
     - bubblewrap
   visiblename: bubblewrap
   version: 0.11.0
-  origversion: 0.11.0-4.fc44
+  origversion: 0.11.0-2.fc43
   status: legacy
   summary: Core execution tool for unprivileged containers
   licenses:
@@ -1715,18 +1428,18 @@
     - LGPL-2.1-or-later
   categories:
     - Unspecified
-- repo: fedora_45
+- repo: fedora_44
   subrepo: release
   srcname: bubblewrap
   binnames:
     - bubblewrap
   visiblename: bubblewrap
-  version: 0.12.0
-  origversion: 0.12.0-1.fc45
+  version: 0.11.0
+  origversion: 0.11.0-4.fc44
   status: legacy
   summary: Core execution tool for unprivileged containers
   licenses:
-    - LGPL-2.1-or-later
+    - LGPL-2.0-or-later
   categories:
     - Unspecified
 - repo: fedora_45
@@ -1738,6 +1451,20 @@
   version: 0.13.1
   origversion: 0.13.1-1.fc45
   status: newest
+  summary: Core execution tool for unprivileged containers
+  licenses:
+    - LGPL-2.1-or-later
+  categories:
+    - Unspecified
+- repo: fedora_45
+  subrepo: release
+  srcname: bubblewrap
+  binnames:
+    - bubblewrap
+  visiblename: bubblewrap
+  version: 0.12.0
+  origversion: 0.12.0-1.fc45
+  status: legacy
   summary: Core execution tool for unprivileged containers
   licenses:
     - LGPL-2.1-or-later
@@ -1760,22 +1487,9 @@
 - repo: gentoo
   srcname: sys-apps/bubblewrap
   visiblename: sys-apps/bubblewrap
-  version: 0.11.2
-  origversion: 0.11.2-r1
-  status: legacy
-  summary: Unprivileged sandboxing tool, namespaces-powered chroot-like solution
-  maintainers:
-    - gnome@gentoo.org
-  licenses:
-    - LGPL-2+
-  categories:
-    - sys-apps
-- repo: gentoo
-  srcname: sys-apps/bubblewrap
-  visiblename: sys-apps/bubblewrap
-  version: 0.12.0
+  version: 0.13.1
   origversion: null
-  status: legacy
+  status: newest
   summary: Unprivileged sandboxing tool, namespaces-powered chroot-like solution
   maintainers:
     - gnome@gentoo.org
@@ -1788,7 +1502,7 @@
   visiblename: sys-apps/bubblewrap
   version: 0.13.0
   origversion: null
-  status: outdated
+  status: legacy
   summary: Unprivileged sandboxing tool, namespaces-powered chroot-like solution
   maintainers:
     - gnome@gentoo.org
@@ -1912,7 +1626,7 @@
   visiblename: sys-apps/bubblewrap
   version: 0.13.0
   origversion: null
-  status: outdated
+  status: legacy
   summary: Unprivileged sandboxing tool, namespaces-powered chroot-like solution
   maintainers:
     - gnome@gentoo.org
@@ -1923,9 +1637,9 @@
 - repo: liguros_develop
   srcname: sys-apps/bubblewrap
   visiblename: sys-apps/bubblewrap
-  version: 0.12.0
+  version: 0.13.1
   origversion: null
-  status: legacy
+  status: newest
   summary: Unprivileged sandboxing tool, namespaces-powered chroot-like solution
   maintainers:
     - gnome@gentoo.org
@@ -1933,33 +1647,6 @@
     - LGPL-2.1+
   categories:
     - sys-apps
-- repo: liguros_develop
-  srcname: sys-apps/bubblewrap
-  visiblename: sys-apps/bubblewrap
-  version: 0.11.2
-  origversion: 0.11.2-r1
-  status: legacy
-  summary: Unprivileged sandboxing tool, namespaces-powered chroot-like solution
-  maintainers:
-    - gnome@gentoo.org
-  licenses:
-    - LGPL-2+
-  categories:
-    - sys-apps
-- repo: mageia_10
-  subrepo: core/release
-  srcname: bubblewrap
-  binnames:
-    - bubblewrap
-  visiblename: bubblewrap
-  version: 0.11.2
-  origversion: 0.11.2-1.mga10
-  status: legacy
-  summary: Core execution tool for unprivileged containers
-  licenses:
-    - LGPLv2+
-  categories:
-    - Security
 - repo: mageia_10
   subrepo: core/updates
   srcname: bubblewrap
@@ -1969,6 +1656,20 @@
   version: 0.12.0
   origversion: 0.12.0-1.mga10
   status: outdated
+  summary: Core execution tool for unprivileged containers
+  licenses:
+    - LGPLv2+
+  categories:
+    - Security
+- repo: mageia_10
+  subrepo: core/release
+  srcname: bubblewrap
+  binnames:
+    - bubblewrap
+  visiblename: bubblewrap
+  version: 0.11.2
+  origversion: 0.11.2-1.mga10
+  status: legacy
   summary: Core execution tool for unprivileged containers
   licenses:
     - LGPLv2+
@@ -2162,6 +1863,21 @@
     - LGPLv2+
   categories:
     - Unspecified
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: bubblewrap
+  binnames:
+    - bubblewrap
+  visiblename: bubblewrap
+  version: 0.12.0
+  origversion: 0.12.0-1~deb13u1
+  status: outdated
+  maintainers:
+    - pkg-utopia-maintainers@lists.alioth.debian.org
+    - gcs@debian.org
+    - smcv@debian.org
+  categories:
+    - admin
 - repo: openeuler_24_09
   srcname: bubblewrap
   binnames:
@@ -2217,21 +1933,6 @@
   visiblename: bubblewrap
   version: 0.9.0
   origversion: 0.9.0-ok2
-  status: outdated
-  maintainers:
-    - packaging@lists.openkylin.top
-    - gcs@debian.org
-    - smcv@debian.org
-  categories:
-    - admin
-- repo: openkylin_3_0
-  subrepo: huanghe/main
-  srcname: bubblewrap
-  binnames:
-    - bubblewrap
-  visiblename: bubblewrap
-  version: 0.11.1
-  origversion: 0.11.1-ok1
   status: outdated
   maintainers:
     - packaging@lists.openkylin.top
@@ -2304,18 +2005,6 @@
   categories:
     - Security
 - repo: opensuse_leap_15_5
-  subrepo: main/oss
-  srcname: bubblewrap
-  visiblename: bubblewrap
-  version: 0.7.0
-  origversion: 0.7.0-150500.1.1
-  status: legacy
-  summary: Core execution tool for unprivileged containers
-  licenses:
-    - LGPL-2.0-or-later
-  categories:
-    - Productivity/Security
-- repo: opensuse_leap_15_5
   subrepo: updates/sle
   srcname: bubblewrap
   visiblename: bubblewrap
@@ -2339,12 +2028,12 @@
     - LGPL-2.0-or-later
   categories:
     - Productivity/Security
-- repo: opensuse_leap_15_6
+- repo: opensuse_leap_15_5
   subrepo: main/oss
   srcname: bubblewrap
   visiblename: bubblewrap
-  version: 0.8.0
-  origversion: 0.8.0-150500.3.3.1
+  version: 0.7.0
+  origversion: 0.7.0-150500.1.1
   status: legacy
   summary: Core execution tool for unprivileged containers
   licenses:
@@ -2381,6 +2070,18 @@
   visiblename: bubblewrap
   version: 0.8.0
   origversion: 0.8.0-150500.3.6.1
+  status: legacy
+  summary: Core execution tool for unprivileged containers
+  licenses:
+    - LGPL-2.0-or-later
+  categories:
+    - Productivity/Security
+- repo: opensuse_leap_15_6
+  subrepo: main/oss
+  srcname: bubblewrap
+  visiblename: bubblewrap
+  version: 0.8.0
+  origversion: 0.8.0-150500.3.3.1
   status: legacy
   summary: Core execution tool for unprivileged containers
   licenses:
@@ -2460,29 +2161,14 @@
     - smcv@debian.org
   categories:
     - admin
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: bubblewrap
-  binnames:
-    - bubblewrap
-  visiblename: bubblewrap
-  version: 0.12.0
-  origversion: 0.12.0-1~deb13u1
-  status: outdated
-  maintainers:
-    - pkg-utopia-maintainers@lists.alioth.debian.org
-    - gcs@debian.org
-    - smcv@debian.org
-  categories:
-    - admin
 - repo: raspbian_oldstable
   subrepo: main
   srcname: bubblewrap
   binnames:
     - bubblewrap
   visiblename: bubblewrap
-  version: 0.8.0
-  origversion: 0.8.0-2+deb12u1
+  version: 0.12.0
+  origversion: 0.12.0-1~deb12u1
   status: outdated
   maintainers:
     - pkg-utopia-maintainers@lists.alioth.debian.org
@@ -2584,6 +2270,20 @@
     - klaatu@member.fsf.org
   categories:
     - system
+- repo: slitaz_x86_64
+  srcname: bubblewrap
+  binname: bubblewrap
+  visiblename: bubblewrap
+  version: 0.13.1
+  origversion: null
+  status: newest
+  summary: Unprivileged sandboxing tool (bwrap).
+  maintainers:
+    - devel@slitaz.org
+  licenses:
+    - LGPL2
+  categories:
+    - system-tools
 - repo: solus
   srcname: bubblewrap
   binname: bubblewrap
@@ -2615,9 +2315,9 @@
 - repo: spack
   srcname: bubblewrap
   visiblename: bubblewrap
-  version: 0.11.0
+  version: 0.13.1
   origversion: null
-  status: outdated
+  status: newest
   maintainers:
     - haampie@spack
   licenses:
@@ -2708,21 +2408,6 @@
   categories:
     - misc
 - repo: ubuntu_24_04
-  subrepo: noble/main
-  srcname: bubblewrap
-  binnames:
-    - bubblewrap
-  visiblename: bubblewrap
-  version: 0.9.0
-  origversion: 0.9.0-1build1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - gcs@debian.org
-    - smcv@debian.org
-  categories:
-    - misc
-- repo: ubuntu_24_04
   subrepo: noble-updates/main
   srcname: bubblewrap
   binnames:
@@ -2737,8 +2422,38 @@
     - smcv@debian.org
   categories:
     - misc
+- repo: ubuntu_24_04
+  subrepo: noble/main
+  srcname: bubblewrap
+  binnames:
+    - bubblewrap
+  visiblename: bubblewrap
+  version: 0.9.0
+  origversion: 0.9.0-1build1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - gcs@debian.org
+    - smcv@debian.org
+  categories:
+    - misc
 - repo: ubuntu_25_04
   subrepo: plucky/main
+  srcname: bubblewrap
+  binnames:
+    - bubblewrap
+  visiblename: bubblewrap
+  version: 0.11.0
+  origversion: 0.11.0-2
+  status: outdated
+  maintainers:
+    - pkg-utopia-maintainers@lists.alioth.debian.org
+    - gcs@debian.org
+    - smcv@debian.org
+  categories:
+    - misc
+- repo: ubuntu_25_10
+  subrepo: questing/main
   srcname: bubblewrap
   binnames:
     - bubblewrap
@@ -2763,21 +2478,6 @@
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
-    - gcs@debian.org
-    - smcv@debian.org
-  categories:
-    - misc
-- repo: ubuntu_25_10
-  subrepo: questing/main
-  srcname: bubblewrap
-  binnames:
-    - bubblewrap
-  visiblename: bubblewrap
-  version: 0.11.0
-  origversion: 0.11.0-2
-  status: outdated
-  maintainers:
-    - pkg-utopia-maintainers@lists.alioth.debian.org
     - gcs@debian.org
     - smcv@debian.org
   categories:
@@ -2842,6 +2542,30 @@
     - smcv@debian.org
   categories:
     - misc
+- repo: vaur
+  srcname: bubblewrap-git
+  binname: bubblewrap-git
+  visiblename: bubblewrap-git
+  version: 0.11.0.r8.g0c408e1
+  origversion: 0.11.0.r8.g0c408e1-1
+  status: rolling
+  summary: Low-level unprivileged sandboxing tool
+  maintainers:
+    - chocobo1@aur
+  licenses:
+    - LGPL-2.0-or-later
+- repo: vaur
+  srcname: bubblewrap-git
+  binname: bubblewrap-suid-git
+  visiblename: bubblewrap-suid-git
+  version: 0.11.0.r8.g0c408e1
+  origversion: 0.11.0.r8.g0c408e1-1
+  status: rolling
+  summary: Low-level unprivileged sandboxing tool (setuid variant)
+  maintainers:
+    - chocobo1@aur
+  licenses:
+    - LGPL-2.0-or-later
 - repo: void_x86_64
   subrepo: x86_64
   srcname: bubblewrap
@@ -2865,12 +2589,291 @@
   summary: Unprivileged sandboxing tool
   maintainers:
     - wonkru-dev@proton.me
-- repo: wikidata
-  srcname: Q111383844
+- repo: eurolinux_8
+  subrepo: baseos
+  srcname: bubblewrap
   visiblename: bubblewrap
-  version: 0.13.1
-  origversion: null
-  status: newest
-  summary: unprivileged sandboxing tool
+  version: 0.4.0
+  origversion: 0.4.0-2.el8_10
+  status: outdated
+  summary: Core execution tool for unprivileged containers
   licenses:
-    - GNU Library General Public License, version 2.0 or later
+    - LGPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: almalinux_8
+  subrepo: BaseOS
+  srcname: bubblewrap
+  visiblename: bubblewrap
+  version: 0.4.0
+  origversion: 0.4.0-1.el8
+  status: outdated
+  summary: Core execution tool for unprivileged containers
+  maintainers:
+    - packager@cloudlinux.com
+  licenses:
+    - LGPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: almalinux_8
+  subrepo: BaseOS
+  srcname: bubblewrap
+  visiblename: bubblewrap
+  version: 0.4.0
+  origversion: 0.4.0-2.el8_10
+  status: outdated
+  summary: Core execution tool for unprivileged containers
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - LGPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: almalinux_8
+  subrepo: BaseOS
+  srcname: bubblewrap
+  visiblename: bubblewrap
+  version: 0.4.0
+  origversion: 0.4.0-3.el8_10
+  status: outdated
+  summary: Core execution tool for unprivileged containers
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - LGPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: centos_8
+  subrepo: BaseOS
+  srcname: bubblewrap
+  visiblename: bubblewrap
+  version: 0.4.0
+  origversion: 0.4.0-1.el8
+  status: outdated
+  summary: Core execution tool for unprivileged containers
+  maintainers:
+    - bugs@centos.org
+  licenses:
+    - LGPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: centos_stream_8
+  subrepo: BaseOS
+  srcname: bubblewrap
+  visiblename: bubblewrap
+  version: 0.4.0
+  origversion: 0.4.0-1.el8
+  status: outdated
+  summary: Core execution tool for unprivileged containers
+  maintainers:
+    - bugs@centos.org
+  licenses:
+    - LGPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: ubuntu_20_04
+  subrepo: focal-updates/main
+  srcname: bubblewrap
+  binnames:
+    - bubblewrap
+  visiblename: bubblewrap
+  version: 0.4.0
+  origversion: 0.4.0-1ubuntu4.1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - gcs@debian.org
+    - smcv@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: epel_7
+  srcname: bubblewrap
+  visiblename: bubblewrap
+  version: 0.3.0
+  origversion: 0.3.0-1.el7
+  status: outdated
+  summary: Core execution tool for unprivileged containers
+  licenses:
+    - LGPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: appstream
+  srcname: bubblewrap
+  visiblename: bubblewrap
+  version: 0.4.0
+  origversion: 0.4.0-2.el8_10
+  status: outdated
+  summary: Core execution tool for unprivileged containers
+  licenses:
+    - LGPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: baseos
+  srcname: bubblewrap
+  visiblename: bubblewrap
+  version: 0.3.0
+  origversion: 0.3.0-1.el8
+  status: legacy
+  summary: Core execution tool for unprivileged containers
+  licenses:
+    - LGPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: baseos
+  srcname: bubblewrap
+  visiblename: bubblewrap
+  version: 0.4.0
+  origversion: 0.4.0-1.el8
+  status: outdated
+  summary: Core execution tool for unprivileged containers
+  licenses:
+    - LGPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: openeuler_20_03_lts_sp3
+  srcname: bubblewrap
+  visiblename: bubblewrap
+  version: 0.3.3
+  origversion: 0.3.3-1.oe1
+  status: outdated
+  summary: Core execution tool for unprivileged containers
+  licenses:
+    - LGPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: openeuler_20_03_lts_sp4
+  srcname: bubblewrap
+  visiblename: bubblewrap
+  version: 0.3.3
+  origversion: 0.3.3-1.oe2003sp4
+  status: outdated
+  summary: Core execution tool for unprivileged containers
+  licenses:
+    - LGPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: openkylin_1_0
+  subrepo: yangtze/main
+  srcname: bubblewrap
+  binnames:
+    - bubblewrap
+  visiblename: bubblewrap
+  version: 0.4.0
+  origversion: 0.4.0-ok3
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - gcs@debian.org
+    - smcv@debian.org
+  categories:
+    - admin
+  vulnerable: true
+- repo: rocky_8
+  subrepo: BaseOS
+  srcname: bubblewrap
+  visiblename: bubblewrap
+  version: 0.4.0
+  origversion: 0.4.0-1.el8
+  status: outdated
+  summary: Core execution tool for unprivileged containers
+  maintainers:
+    - infrastructure@rockylinux.org
+  licenses:
+    - LGPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: rocky_8
+  subrepo: BaseOS
+  srcname: bubblewrap
+  visiblename: bubblewrap
+  version: 0.4.0
+  origversion: 0.4.0-2.el8_10
+  status: outdated
+  summary: Core execution tool for unprivileged containers
+  maintainers:
+    - infrastructure@rockylinux.org
+  licenses:
+    - LGPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: rocky_8
+  subrepo: BaseOS
+  srcname: bubblewrap
+  visiblename: bubblewrap
+  version: 0.4.0
+  origversion: 0.4.0-3.el8_10
+  status: outdated
+  summary: Core execution tool for unprivileged containers
+  maintainers:
+    - infrastructure@rockylinux.org
+  licenses:
+    - LGPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: ubuntu_18_04
+  subrepo: bionic/universe
+  srcname: bubblewrap
+  binnames:
+    - bubblewrap
+  visiblename: bubblewrap
+  version: 0.2.1
+  origversion: 0.2.1-1
+  status: outdated
+  maintainers:
+    - pkg-utopia-maintainers@lists.alioth.debian.org
+    - gcs@debian.org
+    - smcv@debian.org
+  categories:
+    - universe/misc
+  vulnerable: true
+- repo: ubuntu_18_04
+  subrepo: bionic-updates/main
+  srcname: bubblewrap
+  binnames:
+    - bubblewrap
+  visiblename: bubblewrap
+  version: 0.2.1
+  origversion: 0.2.1-1ubuntu0.1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - gcs@debian.org
+    - smcv@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: ubuntu_20_04
+  subrepo: focal/main
+  srcname: bubblewrap
+  binnames:
+    - bubblewrap
+  visiblename: bubblewrap
+  version: 0.4.0
+  origversion: 0.4.0-1ubuntu4
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - gcs@debian.org
+    - smcv@debian.org
+  categories:
+    - misc
+  vulnerable: true
