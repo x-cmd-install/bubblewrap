@@ -47,7 +47,7 @@ x install bubblewrap
 
 ## 流行度
 
-- **Star**: 10,131 · **Fork**: 445 · **开放 issue**: 417 · **贡献者**: 73
+- **Star**: 10,145 · **Fork**: 445 · **开放 issue**: 417 · **贡献者**: 73
 
 ## 累计统计
 
@@ -57,37 +57,18 @@ x install bubblewrap
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 0 | 9 | 2 | 7 | 0 |
-| last60d | 2026-10-29 | 0 | 2 | 15 | 2 | 13 | 2 |
-| 90d | 2026-09-29 | 1 | 3 | 22 | 2 | 16 | 5 |
-| last180d | 2026-07-01 | 3 | 21 | 32 | 10 | 24 | 57 |
-| 360d | 2026-01-02 | 5 | 30 | 36 | 21 | 30 | 88 |
-| last720d | 2025-01-07 | 5 | 32 | 40 | 43 | 49 | 96 |
+| 30d | 2026-11-29 | 0 | 0 | 9 | 2 | 7 | 0 |
+| last60d | 2026-10-30 | 0 | 2 | 15 | 2 | 13 | 2 |
+| 90d | 2026-09-30 | 1 | 3 | 22 | 2 | 16 | 5 |
+| last180d | 2026-07-02 | 3 | 21 | 32 | 10 | 24 | 57 |
+| 360d | 2026-01-03 | 5 | 30 | 36 | 21 | 30 | 88 |
+| last720d | 2025-01-08 | 5 | 32 | 40 | 43 | 49 | 96 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
 | [bubblewrap-0.13.1.tar.xz](https://github.com/containers/bubblewrap/releases/download/v0.13.1/bubblewrap-0.13.1.tar.xz) | 126.4 KiB | `other` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/bubblewrap) 上共有 **213** 个发行版报告此项目。**57** 个 ✅ 已是最新上游版本，**131** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `0.13.1` | ✅ latest |
-| Debian 14 | `0.13.1` | ✅ latest |
-| Debian 13 | `0.12.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.11.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.9.0` | ⚠️ outdated |
-| Arch | `0.13.1` | ✅ latest |
-| Homebrew | `0.13.1` | ✅ latest |
-| Fedora rawhide | `0.13.1` | ✅ latest |
-| Nix unstable | `0.13.1` | ✅ latest |
-| Void | `0.13.1` | ✅ latest |
-| Alpine edge | `0.13.1` | ✅ latest |
-| openSUSE Tumbleweed | `0.13.1` | ✅ latest |
 
 ## 改进这些数据
 
@@ -98,4 +79,4 @@ bubblewrap 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261228.yml` · 2026-12-28T06:55:34Z._
+_数据快照: `data/card/261229.yml` · 2026-12-29T07:23:14Z._
